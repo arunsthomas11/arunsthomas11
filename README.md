@@ -1,100 +1,68 @@
+
 <div align="center">
 
-<p><sub>WOW PROFILE · ARUNSTHOMAS11 · LIVE</sub></p>
+<p><sub>WOW PROFILE · ARUNSTHOMAS11</sub></p>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arunsthomas11"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=living-identity&label=Arun%20S%20Thomas&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=living-identity&label=Arun%20S%20Thomas&v=wow-living-identity-1&mode=dark" width="100%" alt="Arun S Thomas animated Living Identity portrait and ASCII name" />
+  <img src="https://www.gitskins.com/api/section/hero?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=living-identity&label=Arun%20S%20Thomas&v=wow-living-identity-1&mode=dark" width="100%" alt="Arun S Thomas profile header" />
 </picture></a>
-<p><strong>Product-minded developer</strong> · Location: Kerala, India</p>
-<p>Aspiring DevOps/SRE engineer | Linux, Git, Python, shell scripting | Learning AWS, Docker, Kubernetes, Terraform”</p>
-<p><a href="https://github.com/arunsthomas11">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arunsthomas">Website</a></p>
+
+<p><strong>Aspiring DevOps / SRE Engineer</strong> · Kerala, India</p>
+<p>Building practical skills in cloud infrastructure, automation, CI/CD, containers and monitoring.</p>
+<p><a href="https://github.com/arunsthomas11">GitHub</a> · <a href="https://www.linkedin.com/in/arunsthomas">LinkedIn</a></p>
 </div>
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+---
 
-<h2>Identity, with signal</h2>
+## About me
 
-<table width="100%" style="display:table;width:100%;table-layout:fixed;">
-<tr>
-<td width="62%" valign="top"><p>Aspiring DevOps/SRE engineer | Linux, Git, Python, shell scripting | Learning AWS, Docker, Kubernetes, Terraform”</p><p><strong>Focus:</strong> `PHP` · `Dockerfile`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
-<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>2</strong> repos<br /><strong>0</strong> stars<br /><strong>10</strong> contributions<br /><strong>0</strong> followers</p></td>
-</tr>
-</table>
+I am a software-trained professional transitioning into DevOps and Site Reliability Engineering. I enjoy learning by building, documenting infrastructure, automating repeatable tasks and troubleshooting deployments.
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+- **Current focus:** AWS, Linux, Terraform, Docker, Kubernetes and CI/CD.
+- **Hands-on:** Linux/SSH, AWS EC2 and CloudWatch monitoring (metrics, alarms and logs).
+- **Learning:** Infrastructure as Code, container orchestration, deployment automation and observability.
+- **Terraform:** Basic knowledge; building project experience.
 
-<h2>What moves the work</h2>
+## Skills and tools
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&items=PHP%3A%3ACurrent%20focus%7CDockerfile%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/highlights?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&items=PHP%3A%3ACurrent%20focus%7CDockerfile%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Arun S Thomas animated profile highlights" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stack-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stack-2&mode=dark" width="100%" alt="Technology stack graphic" />
 </picture>
 
-<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
+**Working with:** Linux · Bash · Git · AWS · EC2 · CloudWatch · Terraform (basic) · Docker · Kubernetes · Jenkins · Python
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The tools behind the signal</h2>
+## Featured projects
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="Arun S Thomas animated technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fterraform-aws-3tier%2Carunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow&v=wow-projects-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fterraform-aws-3tier%2Carunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow&v=wow-projects-2&mode=dark" width="100%" alt="Featured GitHub projects" />
 </picture>
 
-<p align="center"><sub>PHP · Dockerfile · chosen for the work, not the trend</sub></p>
+### 1. [terraform-aws-3tier](https://github.com/arunsthomas11/terraform-aws-3tier)
+Terraform modules for a three-tier AWS architecture with VPC networking, an Application Load Balancer, EC2 Auto Scaling and RDS MySQL. Includes remote-state setup and deployment/cleanup guidance.
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+### 2. [php-capstone](https://github.com/arunsthomas11/php-capstone)
+A Jenkins and Docker CI/CD learning project using Amazon ECR, Amazon EKS, Helm, Kubernetes and Prometheus/Grafana monitoring configuration.
 
-<h2>Built, shipped, shared</h2>
+### 3. [aws-cicd-php-pipeline](https://github.com/arunsthomas11/aws-cicd-php-pipeline)
+A PHP deployment pipeline implementation using AWS CodeCommit, CodeBuild and CodeDeploy, with EC2 deployment scripts and lifecycle hooks. End-to-end AWS deployment still needs to be configured and verified.
+
+## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow&v=wow-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="Arun S Thomas animated project constellation" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stats-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stats-2&mode=dark" width="100%" alt="GitHub statistics" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow-timeline&v=wow-timeline-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&repos=arunsthomas11%2Fphp-capstone%2Carunsthomas11%2Faws-cicd-php-pipeline&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="Arun S Thomas animated project launch timeline" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-heatmap-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-heatmap-2&mode=dark" width="100%" alt="GitHub contribution activity" />
 </picture>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top"><p><strong><a href="https://github.com/arunsthomas11/php-capstone">php-capstone</a></strong></p><p>End-to-end CI/CD pipeline for a 3-tier PHP app on AWS using Jenkins, ECR, Helm, Kubernetes (EKS), Prometheus and Grafana</p><p><sub>PHP · ⭐ 0</sub></p></td>
-<td width="50%" valign="top"><p><strong><a href="https://github.com/arunsthomas11/aws-cicd-php-pipeline">aws-cicd-php-pipeline</a></strong></p><p>CI/CD pipeline for a PHP app using AWS CodeCommit, CodeBuild and CodeDeploy</p><p><sub>PHP · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Momentum, made visible</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Arun S Thomas animated GitHub signal" />
-</picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The trail behind the work</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Arun S Thomas contribution energy field" />
-</picture>
-
-<p align="center"><sub>0 day current streak · 4 active days</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+---
 
 <div align="center">
-<p><sub>KEEP THE SIGNAL MOVING</sub></p>
-<h2>Make something worth noticing</h2>
-<p>I like working with people who care about craft, context, and shipping the useful version.</p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&website=www.linkedin.com%2Fin%2Farunsthomas&variant=wow&v=wow-social-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=arunsthomas11&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F341029903%3Fu%3D88fd534af8363508aeebdd9c147fefeb69e8a4c8%26v%3D4&website=www.linkedin.com%2Fin%2Farunsthomas&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="Arun S Thomas contact links" />
-</picture>
-<p><a href="https://github.com/arunsthomas11">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arunsthomas">Website</a></p>
-<p><sub>Arun S Thomas · Wow Profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arunsthomas11">GitSkins</a></sub></p>
+  <sub>Learning continuously · Building carefully · Improving through practice</sub>
 </div>
