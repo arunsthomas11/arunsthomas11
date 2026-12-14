@@ -11,6 +11,11 @@
 <p><strong>Aspiring DevOps / SRE Engineer</strong> · Kerala, India</p>
 <p>Building practical skills in cloud infrastructure, automation, CI/CD, containers and monitoring.</p>
 <p><a href="https://github.com/arunsthomas11">GitHub</a> · <a href="https://www.linkedin.com/in/arunsthomas">LinkedIn</a></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=DevOps+%26+SRE+Enthusiast;Building+on+AWS+%7C+Terraform+%7C+Linux;Learning+Docker+%7C+Kubernetes+%7C+CI%2FCD;Automate.+Monitor.+Improve." alt="Animated introduction" />
+</p>
+
 </div>
 
 ---
@@ -65,4 +70,6 @@ A PHP deployment pipeline implementation using AWS CodeCommit, CodeBuild and Cod
 
 <div align="center">
   <sub>Learning continuously · Building carefully · Improving through practice</sub>
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:8B5CF6&height=110&section=footer" width="100%" alt="Animated gradient wave footer" />
 </div>
