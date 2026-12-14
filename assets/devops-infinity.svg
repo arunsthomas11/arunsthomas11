@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">DevOps infinity loop</title>
+  <desc id="desc">An animated DevOps lifecycle showing Plan, Code, Build, Test, Release, Deploy, Operate and Monitor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="330" rx="22" fill="url(#bg)"/>
+  <g opacity=".15" fill="#93c5fd">
+    <circle cx="70" cy="48" r="2"/><circle cx="160" cy="270" r="2"/><circle cx="850" cy="52" r="2"/><circle cx="930" cy="250" r="2"/><circle cx="500" cy="40" r="1.5"/>
+  </g>
+  <text x="500" y="42" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="4">THE DEVOPS INFINITY LOOP</text>
+  <path d="M120 166 C210 55 365 55 500 166 C635 277 790 277 880 166 C790 55 635 55 500 166 C365 277 210 277 120 166Z" fill="none" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+  <path d="M120 166 C210 55 365 55 500 166 C635 277 790 277 880 166 C790 55 635 55 500 166 C365 277 210 277 120 166Z" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-dasharray="18 18">
+    <animate attributeName="stroke-dashoffset" from="0" to="-144" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#0f172a" stroke="#67e8f9" stroke-width="2">
+    <circle cx="170" cy="112" r="31"/><circle cx="335" cy="112" r="31"/><circle cx="500" cy="166" r="31"/><circle cx="665" cy="220" r="31"/>
+    <circle cx="830" cy="220" r="31"/><circle cx="830" cy="112" r="31"/><circle cx="665" cy="112" r="31"/><circle cx="335" cy="220" r="31"/>
+  </g>
+  <g fill="#e0f2fe" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="170" y="117">PLAN</text><text x="335" y="117">CODE</text><text x="500" y="171">BUILD</text><text x="665" y="225">TEST</text>
+    <text x="830" y="225">RELEASE</text><text x="830" y="117">DEPLOY</text><text x="665" y="117">OPERATE</text><text x="335" y="225">MONITOR</text>
+  </g>
+  <circle r="7" fill="#fff" filter="url(#glow)">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M120 166 C210 55 365 55 500 166 C635 277 790 277 880 166 C790 55 635 55 500 166 C365 277 210 277 120 166Z"/>
+  </circle>
+  <text x="500" y="305" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="2">AUTOMATE  •  DELIVER  •  OBSERVE  •  IMPROVE</text>
+</svg>
