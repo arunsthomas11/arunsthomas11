@@ -29,6 +29,12 @@ I am a software-trained professional transitioning into DevOps and Site Reliabil
 - **Learning:** Infrastructure as Code, container orchestration, deployment automation and observability.
 - **Terraform:** Basic knowledge; building project experience.
 
+## The DevOps lifecycle
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arunsthomas11/arunsthomas11/main/assets/devops-infinity.svg" width="100%" alt="Animated DevOps infinity loop: Plan, Code, Build, Test, Release, Deploy, Operate and Monitor" />
+</p>
+
 ## Skills and tools
 
 <picture>
